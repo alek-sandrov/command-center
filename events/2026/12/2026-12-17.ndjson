@@ -1,2 +1,4 @@
 {"t":1797470591525,"src":"heating","op":"open","key":"2723f1ff1837","data":{"district":20,"region":"Яворов","name":"Част от Яворов","addresses":"Бл. 32, 33, 34, 35, 36, 37, 38, 39, 40, 50, 51, 52, 53, 54, 55 и 56.","from":1797456900000,"until":1797629700000,"lat":42.68364,"lng":23.35195}}
 {"t":1797470591525,"src":"earthquakes","op":"open","key":"df04a51a2580","data":{"time":1797457384780,"mag":2.1,"region":"BULGARIA","km":46,"depth":13,"lat":42.42,"lng":23.73,"url":"https://www.seismicportal.eu/eventdetails.html?unid=20261216_0000296"}}
+{"t":1797493420664,"src":"heating","op":"close","key":"97fda4bba2f8","first":1797449856984,"last":1797470591525}
+{"t":1797493420664,"src":"heating","op":"close","key":"f2986c203354","first":1797449856984,"last":1797470591525}
